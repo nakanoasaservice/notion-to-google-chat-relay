@@ -19,7 +19,7 @@
 		"hono": "^4.12.27"
 	},
 	"devDependencies": {
-		"@cloudflare/vite-plugin": "^1.38.0",
+		"@cloudflare/vite-plugin": "^2.2.0",
 		"@cloudflare/vitest-plugin": "^1.13.0",
 		"@notionhq/client": "^5.35.2",
 		"@types/node": "^26.6.12",
