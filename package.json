@@ -23,7 +23,7 @@
 		"@cloudflare/vitest-plugin": "^1.13.0",
 		"@notionhq/client": "^5.35.2",
 		"@types/node": "^26.6.12",
-		"typescript": "^6.0.3",
+		"typescript": "^7.1.2",
 		"vite": "catalog:",
 		"vite-plus": "catalog:",
 		"vitest": "catalog:",
