@@ -20,14 +20,14 @@
 	},
 	"devDependencies": {
 		"@cloudflare/vite-plugin": "^1.38.0",
-		"@cloudflare/vitest-plugin": "^1.8.4",
-		"@notionhq/client": "^5.22.0",
-		"@types/node": "^26.1.0",
+		"@cloudflare/vitest-plugin": "^1.13.0",
+		"@notionhq/client": "^5.35.2",
+		"@types/node": "^26.6.12",
 		"typescript": "^6.0.3",
 		"vite": "catalog:",
 		"vite-plus": "catalog:",
 		"vitest": "catalog:",
-		"wrangler": "^4.106.0"
+		"wrangler": "^4.176.0"
 	},
 	"devEngines": {
 		"runtime": {
